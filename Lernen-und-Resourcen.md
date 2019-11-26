@@ -9,6 +9,7 @@ Hier finden sich kommentierte Resourcen, um Wissen über das Thema Blockchain au
 # Blockchain: Hype oder Innovation?
 
 Prof. Dr. Christoph Meinel und Tatiana Gayvoronskaya, openHPI, 2018
+
 https://open.hpi.de/courses/blockchain2018
 
 Kostenloser Kurs auf open.hpi.de/ der den Anspruch hat einen eigenen Standpunkt zur Blockchain-Technologie zu finden und aufzuzeigen welche Eigenschaften wirklich innovativ sind und welche nicht.
@@ -16,6 +17,7 @@ Kostenloser Kurs auf open.hpi.de/ der den Anspruch hat einen eigenen Standpunkt 
 # Blockchain - Sicherheit auch ohne Trust Center
 
 Prof. Dr. Christoph Meinel, openHPI, 2019
+
 https://open.hpi.de/courses/blockchain2019
 
 Konstenloser Kurs auf open.hpi.de der einen tieferen und gleichzeitig kompakten Einblick in die grundlegenden Konzepte und Herausforderungen komplexer verteilter Systeme geben soll.
