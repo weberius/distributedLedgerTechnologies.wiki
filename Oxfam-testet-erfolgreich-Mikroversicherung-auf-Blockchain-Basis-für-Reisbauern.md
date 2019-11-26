@@ -9,4 +9,4 @@ Oxfam in Sri Lanka, Etherisc, AON Plc und Sanasa Insurance betreiben in SRI Lank
 [index-based insurance](https://en.wikipedia.org/wiki/Index-based_insurance))
 [Oxfam in Sri Lanka](https://sri-lanka.oxfam.org/))
 [Etherisc, ein auf dezentrale Versicherung spezialisiertes Unternehmen](https://etherisc.com/))
-AON Plc (http://www.aon.com))
+[AON Plc](http://www.aon.com))
