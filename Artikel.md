@@ -1,5 +1,7 @@
 # Artikel erschienen in Medium
 
+Auf dieser Seite sammele ich, zur leichteren Wiederauffindbarkeit, Artikel.
+
 ## What are the Best Charting Platforms for Trading Cryptocurrency?
 
 _If you are serious about trading cryptocurrency, knowledge of the best charting platforms is important._
@@ -32,8 +34,13 @@ _Despite the collapse of prices both in terms of dollars and bitcoin value, 2019
 https://medium.com/@deepitag/ethereum-the-unicorn-in-the-room-is-the-lack-of-adoption-557a8d71f780
 
 ## Books About Bitcoin That You Should Read In 2020
-by Sylvain Saurel
-Dec 9, 2019 · 8 min read
+
+_The year 2020 is already here. Bitcoin had an excellent 2019 being the market’s best performing asset far ahead of gold and the S&P 500. In addition, more and more people are talking about Bitcoin and are beginning to realize that the current monetary and financial system is reaching its limits. More and more people are wondering whether Bitcoin could not be a credible alternative to this flawed system._
+
+- Sylvain Saurel
+- Dec 9, 2019
+- 8 min read
+
 https://medium.com/@ssaurel/books-about-bitcoin-that-you-should-read-in-2020-10fc4337b479
 
 ## How did the Dapps fare in 2019?
