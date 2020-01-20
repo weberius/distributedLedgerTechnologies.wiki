@@ -56,6 +56,11 @@ _Decentralized Applications have been the new rage with the advent of blockchain
 https://medium.com/@khanfk/how-did-the-dapps-fare-in-2019-21ba5f2e657f
 
 ## 4 Things You Need To Know Before You Invest In Bitcoin
-By Sana Uqaili on ALTCOIN MAGAZINE
-Nov 10, 2019 · 6 min read
+
+_So cryptocurrency doesn’t seem to go away any time soon, and even if it does, it would definitely not go away without a fight. You might remember when Jamie Dimon, the CEO of JPMorgan Chase, made a statement calling bitcoin a fraud._
+
+- Sana Uqaili on ALTCOIN MAGAZINE
+- Nov 10, 2019
+- 6 min read
+
 https://medium.com/@sanauqaili/4-things-you-need-to-know-before-you-invest-in-bitcoin-69e2b19cec1
