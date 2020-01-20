@@ -15,6 +15,7 @@ https://medium.com/@jholmes91/what-are-the-best-charting-platforms-for-cryptocur
 
 ## There ain’t no under-collateralized loans
 
+_A common criticism of the “successful” decentralized finance applications on ethereum (which is dominated by lending platforms) is that the loans are all over-collateralized. In Maker a DAI loan must be kept over 150% collateralized by ETH, with similar ratios required at compound bZx, etc. This is required so that, if the collateral value starts to drop to a point where there would not be an incentive to pay back the loan (below the loan amount + accrued interest) the collateral can automatically be sold to make the borrower whole and provide the expected return. This is all done automagically on the ethereum blockchain using smart contracts and the fact that it is only using assets native to the blockchain allows for this to work quite seamlessly. I would argue that this is still reasonably capital efficient because borrowers that have confidence in the value of their collateral can get some liquidity to run a . business or make purchases without selling an asset and triggering a taxable event (at least in the US)._
 
 - Jonathan Tompkins
 - Jan 13, 2020
