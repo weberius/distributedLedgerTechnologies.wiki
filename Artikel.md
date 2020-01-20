@@ -7,17 +7,19 @@ If you are serious about trading cryptocurrency, knowledge of the best charting 
 This article outlines the best options, summarising the advantages and disadvantages of each.
 What constitutes the “best” charting platform depends on what you want to do. Maybe you want to place trades seamlessly from the platform. Or perhaps you want to chart every altcoin in existence. Do you want to use a particular indicator (or even create your own)?
 
-Jamie Holmes in Coinmonks
-Jan 3, 2020
-9 min read
+- Jamie Holmes in Coinmonks
+- Jan 3, 2020
+- 9 min read
 
 [https://medium.com/@jholmes91/what-are-the-best-charting-platforms-for-cryptocurrency-trading-85aade584d80](https://medium.com/@jholmes91/what-are-the-best-charting-platforms-for-cryptocurrency-trading-85aade584d80)
 
 ## There ain’t no under-collateralized loans
-Jonathan Tompkins
-by Jonathan Tompkins
-Jan 13, 2020
-6 min read
+
+
+- Jonathan Tompkins
+- Jan 13, 2020
+- 6 min read
+
 https://medium.com/@jon.tomp/there-aint-no-under-collateralized-loans-2b51ccb3b79
 
 ## Ethereum: the Unicorn in the Room is the lack of adoption
