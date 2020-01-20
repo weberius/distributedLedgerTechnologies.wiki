@@ -8,6 +8,6 @@ Hashes sind übrigens mehrere Zeichen lange Zeichenketten, die aufgrund eines Do
 
 # Resourcen
 
-[Storing Documents on the Blockchain: Why, How, and Where](https://coincentral.com/storing-documents-on-the-blockchain-why-how-and-where/))
+[Storing Documents on the Blockchain: Why, How, and Where](https://coincentral.com/storing-documents-on-the-blockchain-why-how-and-where/)
 
-[Kryptographische Hashfunktion](https://de.wikipedia.org/wiki/Kryptographische_Hashfunktion))
+[Kryptographische Hashfunktion](https://de.wikipedia.org/wiki/Kryptographische_Hashfunktion)
