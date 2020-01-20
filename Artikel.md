@@ -22,6 +22,18 @@ _Despite the collapse of prices both in terms of dollars and bitcoin value, 2019
 
 https://medium.com/@deepitag/ethereum-the-unicorn-in-the-room-is-the-lack-of-adoption-557a8d71f780
 
+## A Complete and Working Blockchain
+
+ccarcaci; 
+Jan 7, 2020; 
+6 min read
+
+_Blockchain: everyone’s talking about it, only few people know how it works_
+
+_This article will go deep into the technical details of Blockchain providing a simple but working Node.js example._
+
+https://medium.com/coinmonks/blockchain-example-c2f97b811d17
+
 ## What are the Best Charting Platforms for Trading Cryptocurrency?
 
 Jamie Holmes in Coinmonks;
