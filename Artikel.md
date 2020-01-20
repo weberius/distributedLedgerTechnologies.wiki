@@ -78,3 +78,13 @@ Nov 10, 2019;
 _So cryptocurrency doesn’t seem to go away any time soon, and even if it does, it would definitely not go away without a fight. You might remember when Jamie Dimon, the CEO of JPMorgan Chase, made a statement calling bitcoin a fraud._
 
 https://medium.com/@sanauqaili/4-things-you-need-to-know-before-you-invest-in-bitcoin-69e2b19cec1
+
+## EU Blockchain Observatory and Forum
+
+Parallel 38°; 
+Nov 11, 2018; 
+6 min read
+
+_The European Union Blockchain Observatory and Forum (EUBOF) is an EU Commission initiative to accelerate blockchain adoption, development and innovation within the Union. EUBOF mission is to monitor projects in Europe, publish reports and distribute knowledge about blockchain, build a transparent forum to share information and opinions, focusing on the role the EU should have in the blockchain industry._
+
+https://medium.com/@parallel38/blockchain-innovation-in-europe-f6d97eacd3f0
