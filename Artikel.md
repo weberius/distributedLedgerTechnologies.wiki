@@ -2,7 +2,6 @@
 
 Auf dieser Seite sammele ich, zur leichteren Wiederauffindbarkeit, Artikel.
 
-
 ## There ain’t no under-collateralized loans
 
 Jonathan Tompkins;
