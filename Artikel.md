@@ -2,18 +2,6 @@
 
 Auf dieser Seite sammele ich, zur leichteren Wiederauffindbarkeit, Artikel.
 
-## What are the Best Charting Platforms for Trading Cryptocurrency?
-
-_If you are serious about trading cryptocurrency, knowledge of the best charting platforms is important._
-
-_This article outlines the best options, summarising the advantages and disadvantages of each._
-_What constitutes the “best” charting platform depends on what you want to do. Maybe you want to place trades seamlessly from the platform. Or perhaps you want to chart every altcoin in existence. Do you want to use a particular indicator (or even create your own)?_
-
-- Jamie Holmes in Coinmonks
-- Jan 3, 2020
-- 9 min read
-
-https://medium.com/@jholmes91/what-are-the-best-charting-platforms-for-cryptocurrency-trading-85aade584d80
 
 ## There ain’t no under-collateralized loans
 
@@ -33,15 +21,18 @@ _Despite the collapse of prices both in terms of dollars and bitcoin value, 2019
 
 https://medium.com/@deepitag/ethereum-the-unicorn-in-the-room-is-the-lack-of-adoption-557a8d71f780
 
-## Books About Bitcoin That You Should Read In 2020
+## What are the Best Charting Platforms for Trading Cryptocurrency?
 
-_The year 2020 is already here. Bitcoin had an excellent 2019 being the market’s best performing asset far ahead of gold and the S&P 500. In addition, more and more people are talking about Bitcoin and are beginning to realize that the current monetary and financial system is reaching its limits. More and more people are wondering whether Bitcoin could not be a credible alternative to this flawed system._
+_If you are serious about trading cryptocurrency, knowledge of the best charting platforms is important._
 
-- Sylvain Saurel
-- Dec 9, 2019
-- 8 min read
+_This article outlines the best options, summarising the advantages and disadvantages of each._
+_What constitutes the “best” charting platform depends on what you want to do. Maybe you want to place trades seamlessly from the platform. Or perhaps you want to chart every altcoin in existence. Do you want to use a particular indicator (or even create your own)?_
 
-https://medium.com/@ssaurel/books-about-bitcoin-that-you-should-read-in-2020-10fc4337b479
+- Jamie Holmes in Coinmonks
+- Jan 3, 2020
+- 9 min read
+
+https://medium.com/@jholmes91/what-are-the-best-charting-platforms-for-cryptocurrency-trading-85aade584d80
 
 ## How did the Dapps fare in 2019?
 
@@ -54,6 +45,27 @@ _Decentralized Applications have been the new rage with the advent of blockchain
 - 4 min read
 
 https://medium.com/@khanfk/how-did-the-dapps-fare-in-2019-21ba5f2e657f
+
+## Books About Bitcoin That You Should Read In 2020
+
+_The year 2020 is already here. Bitcoin had an excellent 2019 being the market’s best performing asset far ahead of gold and the S&P 500. In addition, more and more people are talking about Bitcoin and are beginning to realize that the current monetary and financial system is reaching its limits. More and more people are wondering whether Bitcoin could not be a credible alternative to this flawed system._
+
+- Sylvain Saurel
+- Dec 9, 2019
+- 8 min read
+
+https://medium.com/@ssaurel/books-about-bitcoin-that-you-should-read-in-2020-10fc4337b479
+
+## Bitcoin and the Internet
+
+_**Note** 
+This comparison is more conceptual in nature, than functionally accurate — but it’s designed to help with creating a mental model or reference point for understanding Bitcoin as an open network._
+
+- Aleksandar Svetski
+- Dec3, 2019
+- 6 min read
+
+https://medium.com/@AleksSvetski/bitcoin-and-the-internet-ba3eff2fc39e
 
 ## 4 Things You Need To Know Before You Invest In Bitcoin
 
